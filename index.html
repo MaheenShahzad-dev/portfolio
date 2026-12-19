@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maheen Shahzad — Portfolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="wrap">
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="d-flex flex-column">
+      <span class="close-btn">&times;</span>
+      <div class="sidebar-top text-center p-4">
+
+        <img src="assets/logo2.png"  alt="Maheen" class="avatar mb-2">
+        <div class="name">Maheen Shahzad</div>
+        <div class="role">Full-Stack Developer</div>
+      </div>
+
+      <nav class="nav flex-column mt-2 px-2">
+        <a class="nav-link" href="#home">HOME</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills & Tools</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#certificates">Certificates</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="mt-auto sidebar-foot p-3 text-center">
+        <div class="muted">Karachi, Pakistan</div>
+        <div class="muted">mmr.faisy@gmail.com</div>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <div id="main">
+      <header class="mobile-header ">
+        <div class="mobile-title">Maheen Shahzad</div>
+        <button id="menu-btn" class="btn btn-sm btn-outline-light">Menu</button>
+      </header>
+
+      <main>
+          <!-- HERO -->
+          <section id="home" class="hero">
+              <canvas id="hero-bubbles"></canvas>
+              <div class="hero-content" data-aos="fade-up">
+                  <h1 class="hero-title">
+                      Hi, I’m <span>Maheen Shahzad</span><br>
+                      I Build Beautiful & Reliable Web Apps
+                  </h1>
+                  <p class="hero-subtitle">
+                      Full-Stack Developer passionate about creating interactive, modern experiences with clean design.
+                  </p>
+                  <a href="assets/Maheen_Shahzad_fullstack_Developer_resume.pdf" target="blank" download class="btn btn-primary mt-3">Download CV</a>
+              </div>
+          </section>
+
+
+
+
+          <!-- ABOUT -->
+          <section id="about" class="section">
+              <div class="container" data-aos="fade-up">
+                  <h2 class="section-title text-center">About Me</h2>
+                  <div class="row align-items-center mt-4">
+                      <div class="col-md-6 mb-3 mb-md-0">
+                          <img src="assets/About.jpg" alt="About" class="img-fluid rounded-3 shadow-sm">
+                      </div>
+                      <div class="col-md-6">
+                          <p class="lead">
+                            I’m a <strong>Full-Stack Web Developer</strong> who enjoys building useful web applications from scratch. I work with the <strong>MERN stack, Laravel, ASP.NET, and WordPress</strong> to handle both the frontend design and the backend database logic.
+                          </p>
+                          <div class="info-list mt-3">
+                              <p><strong>Phone :</strong> +92 310 2235811</p>
+
+                              <p><strong>Email :</strong> mmr.faisy@gmail.com</p>
+                              <p><strong>Location :</strong> Karachi, Pakistan</p>
+                              <p><strong>Languages :</strong> English, Urdu</p>
+                              <p><strong>Freelance :</strong> Available</p>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </section>
+
+
+          <!-- SKILLS -->
+          <section id="skills" class="section">
+              <div class="container" data-aos="fade-up">
+                  <h2 class="section-title text-center">Skills & Tools</h2>
+                  <div class="skills-grid mt-4">
+
+                      <!-- HTML -->
+                      <div class="skill-ring" data-level="90">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=html" alt="HTML" class="skill-img">
+                              <span class="skill-label">HTML</span>
+                          </div>
+                      </div>
+
+                      <!-- CSS -->
+                      <div class="skill-ring" data-level="85">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=css" alt="CSS" class="skill-img">
+                              <span class="skill-label">CSS</span>
+                          </div>
+                      </div>
+
+                      <!-- JavaScript -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" class="skill-img">
+                              <span class="skill-label">JavaScript</span>
+                          </div>
+                      </div>
+
+                      <!-- React JS -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=react" alt="React JS" class="skill-img">
+                              <span class="skill-label">React Js</span>
+                          </div>
+                      </div>
+                        <!-- Node JS -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=nodejs" alt="Node Js" class="skill-img">
+                              <span class="skill-label">Node Js</span>
+                          </div>
+                      </div>
+  <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=express" alt="Express Js" class="skill-img">
+                              <span class="skill-label">Express Js</span>
+                          </div>
+                      </div>
+
+
+                      <!-- Bootstrap -->
+                      <div class="skill-ring" data-level="85">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" class="skill-img">
+                              <span class="skill-label">Bootstrap</span>
+                          </div>
+                      </div>
+
+                      <!-- Tailwind -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind" class="skill-img">
+                              <span class="skill-label">Tailwind</span>
+                          </div>
+                      </div>
+
+                      <!-- XML & JSON -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src=https://cdn-icons-png.flaticon.com/512/136/136525.png
+                                   " alt="XML & JSON" class="skill-img">
+                              <span class="skill-label">XML & JSON</span>
+                          </div>
+                      </div>
+
+                      <!-- PHP -->
+                      <div class="skill-ring" data-level="90">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=php" alt="PHP" class="skill-img">
+                              <span class="skill-label">PHP</span>
+                          </div>
+                      </div>
+
+                      <!-- Laravel -->
+                      <div class="skill-ring" data-level="85">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" class="skill-img">
+                              <span class="skill-label">Laravel</span>
+                          </div>
+                      </div>
+
+                      <!-- ASP.NET -->
+                      <div class="skill-ring" data-level="70">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=dotnet" alt="ASP.NET" class="skill-img">
+                              <span class="skill-label">ASP.NET</span>
+                          </div>
+                      </div>
+
+                      <!-- C# -->
+                      <div class="skill-ring" data-level="70">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://cdn-icons-png.flaticon.com/512/6132/6132221.png
+
+" alt="C#" class="skill-img">
+                              <span class="skill-label">C#</span>
+                          </div>
+                      </div>
+ <div class="skill-ring" data-level="70">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=dart" alt="Dart" class="skill-img">
+                              <span class="skill-label">Dart</span>
+                          </div>
+                      </div>
+
+                       <div class="skill-ring" data-level="70">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" class="skill-img">
+                              <span class="skill-label">Flutter</span>
+                          </div>
+                      </div>
+                        <!-- //wordpress -->
+  <div class="skill-ring" data-level="90">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=wordpress" alt="Wordpress" class="skill-img">
+                              <span class="skill-label">Wordpress</span>
+                          </div>
+                      </div>
+                            <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB " class="skill-img">
+                              <span class="skill-label">MongoDB </span>
+                          </div>
+                      </div>
+                      <!--  SQL -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://cdn-icons-png.flaticon.com/512/2772/2772128.png" alt="SQL " class="skill-img">
+                              <span class="skill-label">SQL </span>
+                          </div>
+                      </div>
+                      <!--  MySQL -->
+                      <div class="skill-ring" data-level="90">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=mysql" alt=" MySQL" class="skill-img">
+                              <span class="skill-label">MySQL</span>
+                          </div>
+                      </div>
+                   
+                      <!-- Git & GitHub -->
+                      <div class="skill-ring" data-level="85">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=git" alt="Git & GitHub" class="skill-img">
+                              <span class="skill-label">Git & GitHub</span>
+                          </div>
+                      </div>
+<!-- n8n -->
+
+
+  <div class="skill-ring" data-level="90">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/n8n.png" alt="n8n" class="skill-img">
+                              <span class="skill-label">n8n</span>
+                          </div>
+                      </div>
+                      <!-- Canva -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="assets/canva.jfif" alt="Canva" class="skill-img">
+                              <span class="skill-label">Canva</span>
+                          </div>
+                      </div>
+
+                      <!-- MS Office -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="assets/msoffice.png
+
+" alt="MS Office" class="skill-img">
+                              <span class="skill-label">MS Office</span>
+                          </div>
+                      </div>
+
+                      <!-- MS Azure -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=azure" alt="MS Azure" class="skill-img">
+                              <span class="skill-label">MS Azure</span>
+                          </div>
+                      </div>
+
+                      <!-- Postman -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=postman" alt="Postman" class="skill-img">
+                              <span class="skill-label">Postman</span>
+                          </div>
+                      </div>
+
+                      <!-- VS Code -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" class="skill-img">
+                              <span class="skill-label">VS Code</span>
+                          </div>
+                      </div>
+
+                      <!-- Visual Studio -->
+                      <div class="skill-ring" data-level="80">
+                          <svg class="circle" width="120" height="120">
+                              <circle cx="60" cy="60" r="54"></circle>
+                              <circle cx="60" cy="60" r="54" class="progress"></circle>
+                          </svg>
+                          <div class="skill-text">
+                              <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" class="skill-img">
+                              <span class="skill-label">Visual Studio</span>
+                          </div>
+                      </div>
+
+                  </div>
+              </div>
+          </section>
+
+
+
+
+<!-- SERVICES -->
+     <!-- SERVICES -->
+          <section id="services" class="section">
+              <div class="container" data-aos="fade-up">
+                  <h2 class="section-title text-center">Services</h2>
+                  <div class="row g-4 mt-3 justify-content-center">
+
+                      <!-- Website Development -->
+                      <div class="col-md-6 col-lg-4">
+                          <div class="service-card p-4 h-100">
+                              <div class="service-number mb-2" style="font-size: 0.85rem; font-weight: 700; opacity: 0.6;">01</div>
+                              <h5 class="service-title mb-2">Website Development</h5>
+                              <p class="service-desc mb-0">Responsive business sites, portfolios, and WordPress websites built with clean HTML, CSS, and JavaScript.</p>
+                          </div>
+                      </div>
+
+                      <!-- Web Applications -->
+                      <div class="col-md-6 col-lg-4">
+                          <div class="service-card p-4 h-100">
+                              <div class="service-number mb-2" style="font-size: 0.85rem; font-weight: 700; opacity: 0.6;">02</div>
+                              <h5 class="service-title mb-2">Full-Stack Web Apps</h5>
+                              <p class="service-desc mb-0">Custom management systems and e-commerce platforms developed using the MERN stack, Laravel, or ASP.NET.</p>
+                          </div>
+                      </div>
+
+                      <!-- Mobile Applications -->
+                      <div class="col-md-6 col-lg-4">
+                          <div class="service-card p-4 h-100">
+                              <div class="service-number mb-2" style="font-size: 0.85rem; font-weight: 700; opacity: 0.6;">03</div>
+                              <h5 class="service-title mb-2">Mobile Applications</h5>
+                              <p class="service-desc mb-0">Cross-platform Android and iOS mobile apps built with Flutter, Dart, and Firebase.</p>
+                          </div>
+                      </div>
+
+                      <!-- Hosting & Deployment -->
+                      <div class="col-md-6 col-lg-4">
+                          <div class="service-card p-4 h-100">
+                              <div class="service-number mb-2" style="font-size: 0.85rem; font-weight: 700; opacity: 0.6;">04</div>
+                              <h5 class="service-title mb-2">Deployment & Hosting</h5>
+                              <p class="service-desc mb-0">Domain setup, SSL configuration, and deploying web applications to live servers.</p>
+                          </div>
+                      </div>
+
+                      <!-- Maintenance & Updates -->
+                      <div class="col-md-6 col-lg-4">
+                          <div class="service-card p-4 h-100">
+                              <div class="service-number mb-2" style="font-size: 0.85rem; font-weight: 700; opacity: 0.6;">05</div>
+                              <h5 class="service-title mb-2">Maintenance & Fixes</h5>
+                              <p class="service-desc mb-0">Bug fixing, performance improvements, database updates, and ongoing site support.</p>
+                          </div>
+                      </div>
+
+                  </div>
+              </div>
+          </section>
+
+
+
+
+        
+          <!-- ===== EDUCATION SECTION ===== -->
+          <section id="education" class="section section-navy">
+              <div class="container">
+                  <h2 class="section-title">Education</h2>
+
+                  <div class="timeline">
+
+                      <!-- Advanced Diploma -->
+                      <div class="timeline-item">
+                          <div class="timeline-icon pulse"><i class="fas fa-laptop-code"></i></div>
+                          <div class="timeline-content">
+                              <h3>Advance Diploma in Software Engineering (Aptech Learning)</h3>
+                              <p><strong>Institute:</strong> Aptech Computer Education</p>
+                              <p><strong>Duration:</strong> 2024 – Ongoing</p>
+                              <p><strong>Overview:</strong> Focused on full-stack development, system design, and application deployment using modern frameworks and tools.</p>
+                              <ul class="edu-skills">
+                                  <li>Front-End & Back-End Development</li>
+                                  <li>Database Management</li>
+                                  <li>Cloud Integration & RESTful APIs</li>
+                                  <li>Project Management & Agile Practices</li>
+                              </ul>
+                          </div>
+                      </div>
+
+                      <!-- Intermediate -->
+                      <div class="timeline-item">
+                          <div class="timeline-icon pulse"><i class="fas fa-graduation-cap"></i></div>
+                          <div class="timeline-content">
+                              <h3>Intermediate in Computer Science (ICS)</h3>
+                              <p><strong>Institute:</strong> Women's College Shahrah - e - Liaquat</p>
+                              <p><strong>Duration:</strong> 2024 – 2026</p>
+                              <p><strong>Overview:</strong> Built strong foundations in programming, logic-building, and problem-solving skills essential for software applications.</p>
+                              <ul class="edu-skills">
+                                  <li>Programming Fundamentals</li>
+                                  <li>Mathematics & Logical Reasoning</li>
+                                  <li>Networking & Computer Architecture</li>
+                                  <li>Software Documentation & Reports</li>
+                              </ul>
+                          </div>
+                      </div>
+
+                  </div>
+              </div>
+          </section>
+
+
+
+          <!-- ===== CERTIFICATE SECTION ===== -->
+          <section id="certificates" class="section section-darkblue">
+              <div class="container">
+                  <h2 class="section-title"> Certificates</h2>
+
+                  <div class="cert-grid">
+                      <!-- Project Expo Participation -->
+                      <div class="cert-box">
+                          <h3>Project Expo Participation Certificate </h3>
+                          <p><strong>Event:</strong> Project Expo</p>
+                          <p><strong>Role:</strong> Full-Stack Web Developer</p>
+                          <p>
+                              Designed and developed a complete e-commerce web application for a Vehicle Showroom
+                              Management System, enabling the buying and selling of vehicles between dealers, the
+                              company, and customers.
+                          </p>
+
+
+                          <div class="skills">
+                              <h5>Key Skills & Technologies:</h5>
+                              <p>
+                                  HTML, CSS, Tailwind CSS, JavaScript, ASP.NET, SQL Server,
+                                  PDF Generation, Excel Helper, MS Word Documentation,
+                                  GitHub (Version Control & Collaboration)
+                              </p>
+                          </div>
+
+                          <button class="view-btn" data-file="assets/projectsexpo.pdf" onclick="openPopup(this)">
+                              <i class="fas fa-eye"></i> View Certificate
+                          </button>
+                      </div>
+
+
+                      <!-- CPISM -->
+                      <div class="cert-box">
+                          <h3>CPISM Certificate</h3>
+                          <p><strong>Institute:</strong> Aptech Computer Education</p>
+                          <p><strong>Percentage:</strong> 84%</p>
+                          <p>
+                              Completed CPISM with distinction, gaining strong foundations in web design,
+                              responsive front-end development, SEO practices, and user-focused interface
+                              design for modern web applications.
+                          </p>
+                          <div class="skills">
+                              <h5>Key Skills:</h5>
+                              <p>
+                                  MS Office, HTML, CSS, JavaScript, Bootstrap, jQuery,
+                                  UI/UX Design, SEO Optimization
+                              </p>
+                          </div>
+                          <button class="view-btn" data-file="assets/Maheen_Shahzad_Cpism_certificate.pdf" onclick="openPopup(this)">
+                              <i class="fas fa-eye"></i> View Certificate
+                          </button>
+                      </div>
+
+
+              
+
+                  </div>
+              </div>
+          </section>
+
+          <!-- ===== POPUP ===== -->
+          <div id="certPopup" class="popup" aria-hidden="true">
+              <div class="popup-inner" role="dialog" aria-modal="true">
+                  <button class="popup-close" aria-label="Close" onclick="closePopup()">×</button>
+                  <div id="popupContent"></div>
+              </div>
+          </div>
+          <section id="projects" class="section">
+              <div class="container" data-aos="fade-up">
+                  <h2 class="section-title text-center">Projects</h2>
+
+                  <div class="filter-tabs d-flex justify-content-center gap-3 mt-4 mb-5">
+                      <button class="filter-btn active" data-filter="all">All Projects</button>
+                      <button class="filter-btn " data-filter="full-stack">Full-Stack</button>
+                      <button class="filter-btn" data-filter="frontend">Frontend</button>
+                      <button class="filter-btn" data-filter="backend">Backend</button>
+                      <button class="filter-btn" data-filter="wordpress">WordPress</button>
+                      <button class="filter-btn" data-filter="designing">Designing</button>
+                  </div>
+
+                  <div class="projects-grid mt-4">
+                    <!-- Fitness Tracker Project -->
+                      <div class="project-card " data-aos="fade-up" data-aos-delay="200" data-category="full-stack">
+
+                          <div class="project-img-wrapper">
+                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqSba_nJ4YY7JH3TzH8XpPOiFUxPnMCqUQflVevOmgDGh7761V-Av7zig&s=10" alt="Fitness Tracker App" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>Fitness Tracker</h5>
+                                  <p>MERN stack app for logging workouts, nutrition, weight progress, and analytics charts.</p>
+                                  <div class="project-actions">
+                                      <a href="https://github.com/MaheenShahzad-dev/fitness-tracker-backend.git" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Code</span>
+                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="icon-light" alt="GitHub">
+                                      </a>
+
+                                      <!-- Preview / Launch -->
+                                      <a href="https://fitness-tracker-pi-umber.vercel.app/" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+
+                              </div>
+                          </div>
+
+                      </div>
+                      <!-- Featured Project -->
+                      <div class="project-card " data-aos="fade-up" data-aos-delay="100" data-category="full-stack">
+
+                          <div class="project-img-wrapper">
+                              <img src="assets/hospital.jpg" alt="Hospital Management System" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>Hospital Management System</h5>
+                                  <p>Role-based Laravel app with dashboards, appointments, and email recovery.</p>
+                                  <div class="project-actions">
+                                      <a href="https://github.com/Maheenshahzad100/CARE.git" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Code</span>
+                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="icon-light" alt="GitHub">
+                                      </a>
+
+                                      <!-- Preview / Launch -->
+                                      <a href="#" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+
+
+                              </div>
+                          </div>
+
+                      </div>
+
+                      <!-- Featured Project -->
+                      <div class="project-card " data-aos="fade-up" data-aos-delay="100" data-category="full-stack">
+
+                          <div class="project-img-wrapper">
+                              <img src="assets/car_showroom_06.jpg" alt="Vehicle Management System" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>Vehicle Showroom  Management System</h5>
+                                  <p>vehicle showroom management system with separate Customer and Admin dashboards, streamlining the complete buying and selling process of vehicles efficiently.</p>
+                                  <div class="project-actions">
+                                      <a href=" https://github.com/MaheenShahzad-dev/DriveMaster.git" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Code</span>
+                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="icon-light" alt="GitHub">
+                                      </a>
+
+                                      <!-- Preview / Launch -->
+                                      <a href="#" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+
+<div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="full-stack">
+
+                          <div class="project-img-wrapper">
+                              <img src="https://cdn.dribbble.com/userupload/27830047/file/original-8facc1c7424a9fb67dc401f72f36d7c9.jpg" alt="QuranShelf Mobile App" class="project-image" style="object-fit:contain;">
+                              <div class="project-overlay">
+                                  <h5>QuranShelf</h5>
+                                  <p>Flutter & Firebase Quran app with Surah/Para navigation, audio recitations, bookmarks, Asma-ul-Husna and Asma-un-Nabi.</p>
+                                  <div class="project-actions">
+                                      <a href="https://github.com/MaheenShahzad-dev/QuranShelf.git" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Code</span>
+                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="icon-light" alt="GitHub">
+                                      </a>
+
+                                      <!-- APK Download -->
+                                      <a href="assets/QuranShelf.apk" download class="action-btn glass" target="_blank">
+                                          <span class="action-label">APK</span>
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+                                          </svg>
+                                      </a>
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+                      <!-- Mini Projects -->
+                      <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="frontend">
+
+                          <div class="project-img-wrapper">
+                              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&amp;h=1080&amp;fit=crop" alt="Marketing Design" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>Cafe Tonight</h5>
+                                  <p>Frontend website for a café offering food, drinks, and desserts.</p>
+                                  <div class="project-actions">
+                                      <a href=" https://github.com/Maheenshahzad100/Caf-Tonight.git" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Code</span>
+                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="icon-light" alt="GitHub">
+                                      </a>
+
+                                      <!-- Preview / Launch -->
+                                      <a href="https://maheenshahzad100.github.io/Caf-Tonight/" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+
+                      <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="backend">
+
+                          <div class="project-img-wrapper">
+                              <img src="assets/blog.jpg" alt="Marketing Design" class="project-image" style=" object-fit:contain;">
+                              <div class="project-overlay">
+                                  <h5>Blogs Dashboard</h5>
+                                  <p>A Blogs Dashboard where blogs are added using a seeder and managed through an API with create, read, and delete features.</p>
+                                  <div class="project-actions">
+                                      <a href="  https://github.com/MaheenShahzad-dev/Maheen_Practical_Assessment.git" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Code</span>
+                                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="icon-light" alt="GitHub">
+                                      </a>
+
+                                 
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+
+                      <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="wordpress">
+
+                          <div class="project-img-wrapper">
+                              <img src="assets/beddings.jpg" alt="Marketing Design" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>MF Beddings Collection</h5>
+                                  <p>Ecommerce wordpress Website for a business selling bedsheets and other accessories</p>
+                                  <div class="project-actions">
+                                     
+                                      <!-- Preview / Launch -->
+                                      <a href="https://dev-mf-beddings.pantheonsite.io/" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+
+<div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="wordpress">
+
+                          <div class="project-img-wrapper">
+                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRrR6MNM0FqiFmBtXhwtntuQDkm9GqN06lQWqv2NWqbw&s=10" alt="Dastarkhwan-e-Indus Ecommerce Website" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>Dastarkhwan-e-Indus</h5>
+                                  <p>WordPress & WooCommerce store for traditional food, spices, and culinary products.</p>
+                                  <div class="project-actions">
+                                     
+                                      <!-- Preview / Launch -->
+                                      <a href="https://dev-dastarkhwan-e-indus.pantheonsite.io/" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+
+                   <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="wordpress">
+
+                          <div class="project-img-wrapper">
+                              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7fqgmoZ3ab1LninUr6MjffSg0gs7QTZbIuaetJkFXKg&s=10" alt="Zinc Gym Business Website" class="project-image">
+                              <div class="project-overlay">
+                                  <h5>Zinc Gym</h5>
+                                  <p>WordPress business website showcasing gym memberships, training programs, and class schedules.</p>
+                                  <div class="project-actions">
+                                     
+                                      <!-- Preview / Launch -->
+                                      <a href="https://dev-zinc-gym.pantheonsite.io/" class="action-btn glass" target="_blank">
+                                          <span class="action-label">Preview</span>
+
+                                          <svg class="launch-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M14 3h7v7m0-7L10 14m0 0H3v-7m7 7l11-11" />
+                                          </svg>
+                                      </a>
+                                  </div>
+                              </div>
+                          </div>
+
+                      </div>
+                      <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="designing">
+                          <a href="assets/parlour.png" target="_blank" class="project-link">
+                              <div class="project-img-wrapper">
+                                  <img src="assets/parlour.png" alt="Marketing Design" class="project-image">
+                                  <div class="project-overlay">
+                                      <h5>Marketing Design</h5>
+                                      <p>Social media visuals and posters made in Canva.</p>
+                                  </div>
+                              </div>
+                          </a>
+                      </div>
+                      <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="designing">
+                          <a href="assets/poster2.png" target="_blank" class="project-link">
+                              <div class="project-img-wrapper">
+                                  <img src="assets/poster2.png" alt="Marketing Design" class="project-image">
+                                  <div class="project-overlay">
+                                      <h5>Marketing Design</h5>
+                                      <p>Social media visuals and posters made in Canva.</p>
+                                  </div>
+                              </div>
+                          </a>
+                      </div>
+                      <div class="project-card mini" data-aos="fade-up" data-aos-delay="200" data-category="designing">
+                          <a href="assets/poster3.png" target="_blank" class="project-link">
+                              <div class="project-img-wrapper">
+                                  <img src="assets/poster3.png" alt="Marketing Design" class="project-image">
+                                  <div class="project-overlay">
+                                      <h5>Marketing Design</h5>
+                                      <p>Social media visuals and posters made in Canva.</p>
+                                  </div>
+                              </div>
+                          </a>
+                      </div>
+                     
+                  </div>
+
+                  </div>
+              
+          </section>
+         
+
+
+
+
+          <!-- CONTACT -->
+          <section id="contact" class="section">
+              <div class="container" data-aos="fade-up">
+                  <h2 class="section-title text-center">Contact Me</h2>
+                  <div class="row mt-4 align-items-start">
+                      <div class="col-md-6 mb-4 mb-md-0">
+                          <form class="contact-form" action="https://formspree.io/f/mjkaorwa"
+                                method="POST">
+                              <input type="text" class="form-control mb-3" placeholder="Your Name" required name="name">
+                              <input type="email" class="form-control mb-3" placeholder="Your Email" required name="email">
+                              <textarea class="form-control mb-3" rows="5" placeholder="Your Message" name="message" required></textarea>
+                              <button type="submit" class="btn btn-primary px-4">Send Message</button>
+                          </form>
+                      </div>
+
+                      <div class="col-md-6 ps-md-5">
+                          <div class="contact-box p-4">
+                              <h5>Contact Info</h5>
+                              <div class="contact-info mt-3">
+                                  <p> <strong>Email:</strong> mmr.faisy@gmail.com</p>
+                                  <p>   <strong>Phone:</strong> +92 310 2235811</p>
+                                  <p>  <strong>Address:</strong> Karachi, Sindh, Pakistan</p>
+                              </div>
+
+                              <div class="social-links">
+                                  <a href="https://github.com/MaheenShahzad-dev" target="_blank" class="social-link">
+                                      <i class="bi bi-github"></i><span>GitHub</span>
+                                  </a>
+                                  <a href="https://www.linkedin.com/in/maheen-shahzad-139b7a373/" target="_blank" class="social-link">
+                                      <i class="bi bi-linkedin"></i><span>LinkedIn</span>
+                                  </a>
+                                  <a href="https://wa.me/923102235811" target="_blank" class="social-link">
+                                      <i class="bi bi-whatsapp"></i><span>Whatsapp</span>
+                                  </a>
+                                  <a href="mailto:mmr.faisy@gmail.com" target="_blank" class="social-link">
+                                      <i class="bi bi-envelope"></i><span>Email</span>
+                                  </a>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </section>
+
+          <footer class="text-center muted p-4">&copy; <script> document.write(new Date().getFullYear())</script> Maheen Shahzad</footer>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script> AOS.init({ once:true, duration:700 }); </script>
+
+
+
+
+</body>
+
+
+
+
+
+</html>
